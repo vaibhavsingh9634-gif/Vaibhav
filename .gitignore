@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Database (We want the code to generate this fresh, don't commit it)
+*.db
+*.sqlite3
+
+# OS specific
+.DS_Store
